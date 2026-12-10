@@ -3,113 +3,63 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#003049">
-    <meta name="description" content="황정욱의 보안 포트폴리오. 네트워크 보안 실습과 검증 과정을 코드와 문서로 기록합니다.">
+    <meta name="theme-color" content="#F2F4F7">
+    <meta name="description" content="황정욱의 보안 포트폴리오. 관심 분야와 공개 프로젝트를 소개합니다.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="황정욱 | 보안 포트폴리오">
-    <meta property="og:description" content="보안 문제를 실습으로 이해하고, 검증 과정을 기록합니다.">
+    <meta property="og:description" content="황정욱의 보안 포트폴리오. 관심 분야와 공개 프로젝트를 소개합니다.">
     <meta property="og:url" content="https://jeonguking.github.io/">
     <title>황정욱 | 보안 포트폴리오</title>
     <link rel="canonical" href="https://jeonguking.github.io/">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
   </head>
-  <body>
+  <body id="top">
     <a class="skip-link" href="#main">본문으로 건너뛰기</a>
     <header class="site-header">
       <div class="shell header-inner">
-        <a class="brand" href="#top" aria-label="황정욱 포트폴리오 처음으로">HJ<span class="brand-mark">.</span></a>
+        <a class="brand" href="#top" aria-label="황정욱 포트폴리오 처음으로">jeonguking</a>
         <nav aria-label="주 메뉴">
           <a href="#about">소개</a>
           <a href="#projects">프로젝트</a>
-          <a href="#contact">연결</a>
+          <a href="#contact">프로필</a>
         </nav>
       </div>
     </header>
 
-    <main id="main">
-      <section class="hero shell" id="top" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">SECURITY PORTFOLIO</p>
-          <h1 id="hero-title">보안 문제를<br><em>실습으로 검증합니다</em></h1>
-          <p class="hero-intro">안녕하세요, 황정욱입니다. 보안 분야를 공부하며 네트워크 보안과 보안 검증에 관심을 두고 있습니다.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">프로젝트 보기 <span aria-hidden="true">↗</span></a>
-            <a class="button button-text" href="https://github.com/jeonguking" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <div class="hero-panel" aria-hidden="true">
-          <div class="panel-top"><span>황정욱</span><span>HWANG JEONG UK</span></div>
-          <div class="panel-center">
-            <span class="panel-kicker">FOCUS / 01</span>
-            <strong>SECURITY<br>IN PRACTICE</strong>
-            <span class="panel-rule"></span>
-            <span class="panel-foot">관찰 → 재현 → 기록</span>
-          </div>
-          <div class="panel-bottom"><span>NETWORK</span><span>DOCUMENTATION</span></div>
-        </div>
+    <main class="shell" id="main" tabindex="-1">
+      <section class="intro" id="about" aria-labelledby="name">
+        <h1 id="name">황정욱</h1>
+        <p class="english-name" lang="en">HWANG JEONG UK</p>
+        <p class="intro-text">네트워크 보안을 공부하고 있습니다. 패킷이 오가는 방식과 통신 과정에서 생기는 보안 문제에 관심이 있습니다.</p>
       </section>
 
-      <section class="about section-pad" id="about" aria-labelledby="about-title">
-        <div class="shell about-grid">
-          <div>
-            <p class="eyebrow">ABOUT</p>
-            <h2 id="about-title">과정과 근거를<br>함께 남깁니다</h2>
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">공개 프로젝트</h2>
+
+        <article class="project">
+          <div class="project-summary">
+            <h3>ARP 스푸핑 실습</h3>
+            <p>개인 실습망에서 Windows의 ARP 캐시를 확인했습니다. 실습 중 게이트웨이 IP에 연결된 MAC 주소가 바뀌었습니다.</p>
           </div>
-          <div class="about-body">
-            <p>보안 문제의 동작과 원인을 정확히 이해하고, 확인한 근거를 명확하게 설명하는 태도를 중요하게 생각합니다.</p>
-            <div class="fact-grid">
-              <div><span class="fact-label">관심 분야</span><strong>네트워크 보안<br>보안 검증</strong></div>
-              <div><span class="fact-label">중요한 태도</span><strong>원리 이해<br>근거 중심 설명</strong></div>
-            </div>
+          <a class="repository" href="https://github.com/jeonguking/arp-spoofing-lab" target="_blank" rel="noopener noreferrer" aria-label="ARP 스푸핑 실습 GitHub 저장소">GitHub 저장소</a>
+        </article>
+
+        <article class="project">
+          <div class="project-summary">
+            <h3>개발 하네스</h3>
+            <p>저장소에 개발 문서와 작업 규칙을 정리했습니다. 문서 목록과 내부 링크는 GitHub&nbsp;Actions에서 검사합니다.</p>
           </div>
-        </div>
+          <a class="repository" href="https://github.com/jeonguking/harness" target="_blank" rel="noopener noreferrer" aria-label="개발 하네스 GitHub 저장소">GitHub 저장소</a>
+        </article>
       </section>
 
-      <section class="projects section-pad" id="projects" aria-labelledby="projects-title">
-        <div class="shell">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">SELECTED WORK</p>
-              <h2 id="projects-title">공개 프로젝트</h2>
-            </div>
-            <p>실습 내용과 확인 방법을 저장소에 기록했습니다.</p>
-          </div>
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="project-meta"><span>01 / NETWORK LAB</span><span>C · Linux</span></div>
-              <h3>ARP 스푸핑 실습</h3>
-              <p>직접 구성한 네트워크에서 ARP Reply를 만들고, Windows의 ARP 캐시 변경과 패킷 경로를 확인한 기록입니다.</p>
-              <ul class="project-tags" aria-label="주제"><li>패킷 생성</li><li>재현 환경</li><li>관찰 결과</li></ul>
-              <a class="project-link" href="https://github.com/jeonguking/arp-spoofing-lab" target="_blank" rel="noopener noreferrer" aria-label="ARP 스푸핑 실습 GitHub 저장소 보기">저장소 보기 <span aria-hidden="true">↗</span></a>
-            </article>
-            <article class="project-card">
-              <div class="project-meta"><span>02 / DEVELOPMENT</span><span>Docs · CI</span></div>
-              <h3>개발 하네스</h3>
-              <p>요구사항, 역할, 검증 도구를 연결해 작업 과정을 확인할 수 있도록 구성한 공개 저장소입니다.</p>
-              <ul class="project-tags" aria-label="주제"><li>문서 구조</li><li>검증 스크립트</li><li>GitHub Actions</li></ul>
-              <a class="project-link" href="https://github.com/jeonguking/harness" target="_blank" rel="noopener noreferrer" aria-label="개발 하네스 GitHub 저장소 보기">저장소 보기 <span aria-hidden="true">↗</span></a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
-        <div class="shell contact-inner">
-          <div>
-            <p class="eyebrow">CONNECT</p>
-            <h2 id="contact-title">작업물을 확인해 주세요</h2>
-            <p>공개 코드와 문서는 GitHub에서 볼 수 있습니다.</p>
-          </div>
-          <div class="contact-links">
-            <a class="button button-light" href="https://github.com/jeonguking" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-            <a class="button button-light" href="https://www.linkedin.com/in/%EC%A0%95%EC%9A%B1-%ED%99%A9-72a197455/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
+      <section class="content-section profiles" id="contact" aria-labelledby="profiles-title">
+        <h2 id="profiles-title">프로필</h2>
+        <ul>
+          <li><a href="https://github.com/jeonguking" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/%EC%A0%95%EC%9A%B1-%ED%99%A9-72a197455/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
       </section>
     </main>
-    <footer class="site-footer">
-      <div class="shell footer-inner"><span>© 2026 황정욱</span><span>HWANG JEONG UK</span></div>
-    </footer>
   </body>
 </html>
-
