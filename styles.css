@@ -131,7 +131,8 @@ section {
   line-height: 1.35;
 }
 
-.project {
+.project,
+.credential {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
@@ -140,14 +141,16 @@ section {
   border-bottom: 1px solid var(--rule);
 }
 
-.project h3 {
+.project h3,
+.credential h3 {
   margin: 0 0 0.45rem;
   font-size: 1.22rem;
   letter-spacing: -0.025em;
   line-height: 1.4;
 }
 
-.project p {
+.project p,
+.credential p {
   max-width: 39rem;
   margin: 0;
   color: var(--muted);
@@ -160,6 +163,13 @@ section {
   font-weight: 700;
 }
 
+.credential time {
+  color: var(--muted);
+  font-size: 0.94rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.credentials,
 .profiles {
   margin-top: 3.2rem;
 }
@@ -186,7 +196,8 @@ section {
     padding-bottom: 2.6rem;
   }
 
-  .project {
+  .project,
+  .credential {
     grid-template-columns: 1fr;
   }
 
@@ -194,6 +205,7 @@ section {
     justify-self: start;
   }
 
+  .credentials,
   .profiles {
     margin-top: 2.6rem;
   }
